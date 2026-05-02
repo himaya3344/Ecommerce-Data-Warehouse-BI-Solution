@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="DESKTOP-KL64VRL_MSSQLSERVER2.Ecommerce_DW"
+  DTS:DTSID="{FD37B175-21EF-4885-9C5F-CADEAC284CC5}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=DESKTOP-KL64VRL\MSSQLSERVER2;Initial Catalog=Ecommerce_DW;Provider=MSOLEDBSQL19.1;Integrated Security=SSPI;Trust Server Certificate=True;Application Name=SSIS-EcommerceDW_Solution-{FD37B175-21EF-4885-9C5F-CADEAC284CC5}DESKTOP-KL64VRL\MSSQLSERVER2.Ecommerce_DW;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

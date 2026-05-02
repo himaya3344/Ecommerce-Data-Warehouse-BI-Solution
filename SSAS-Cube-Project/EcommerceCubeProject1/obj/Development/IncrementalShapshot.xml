@@ -1,0 +1,89 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>EcommerceCubeProject1</Database>
+    <Server>localhost\SSAS_Enterprise</Server>
+    <ConnectionString>Data Source=localhost\SSAS_Enterprise;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>Default</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>G5JV5xrbchWRyvpcoOiInS6qogE=3/29/2026 7:37:36 PM3/27/2026 12:28:32 PM</TimeStamp>
+        <ID>
+          <String>Ecommerce DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>95k6uGFGXmt+9s2ajcTbx/t98Xw=3/27/2026 3:07:17 PM3/27/2026 2:35:41 PM</TimeStamp>
+        <ID>
+          <String>Ecommerce DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>HHOL+4I6cLE0tu7B2nP1VIeYvkQ=3/30/2026 1:50:13 AM3/27/2026 3:07:17 PM</TimeStamp>
+        <ID>
+          <String>Dim Referral</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>XBw53hLwky66sK32u7Wcu6VDDT4=4/2/2026 2:09:48 AM3/27/2026 3:07:17 PM</TimeStamp>
+        <ID>
+          <String>Dim Product</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>wQajsjid+0sNYxYvWFTkx2xCknY=3/30/2026 1:50:13 AM3/27/2026 3:07:17 PM</TimeStamp>
+        <ID>
+          <String>Dim Device</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>MNVnWUHepGbDtNYRaRPQXpI0+s0=3/30/2026 1:50:13 AM3/27/2026 3:07:17 PM</TimeStamp>
+        <ID>
+          <String>Dim Customer</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>CxkkLrWdbxyG+NrkOd1IjsGrYzY=3/30/2026 1:50:13 AM3/27/2026 3:07:17 PM</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>xZ3e78BOV2VSqs0qvlSn8KnnIjo=4/2/2026 2:09:48 AM3/27/2026 3:07:17 PMA2169InfQJd4WfURVhGbNy4Ga64=3/27/2026 3:07:17 PM3/27/2026 3:07:17 PM</TimeStamp>
+        <ID>
+          <String>Ecommerce DW</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>hlu8LJ24qH/Xs7ruzs6M5EAxQd0=3/27/2026 12:10:05 PM3/27/2026 12:10:05 PM</TimeStamp>
+      <ID>
+        <String>EcommerceCubeProject1</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2026-04-01T20:39:58.966667Z</LastDeployed>
+</DeploymentSnapshot>

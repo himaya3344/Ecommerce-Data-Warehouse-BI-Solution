@@ -1,0 +1,1615 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="3/20/2026 9:06:36 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-KL64VRL"
+  DTS:CreatorName="DESKTOP-KL64VRL\ASUS"
+  DTS:DTSID="{C62170C5-917D-4DAC-A734-501DF6158221}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionBuild="30"
+  DTS:VersionGUID="{93DBA01E-B882-4C56-9747-E7A37B2FB98E}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[DESKTOP-KL64VRL\MSSQLSERVER2.Ecommerce_Staging1]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{5A7588B1-5962-47F6-A68B-7610EB3470B1}"
+      DTS:ObjectName="DESKTOP-KL64VRL\MSSQLSERVER2.Ecommerce_Staging1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-KL64VRL\MSSQLSERVER2;User ID=;Initial Catalog=Ecommerce_Staging;Provider=MSOLEDBSQL19.1;Persist Security Info=False;Integrated Security=SSPI;Initial File Name=;Trust Server Certificate=True;Server SPN=;Authentication=;Access Token=;Host Name In Certificate=;Server Certificate=;Application Name=SSIS-Package-{5A7588B1-5962-47F6-A68B-7610EB3470B1}DESKTOP-KL64VRL\MSSQLSERVER2.Ecommerce_Staging1;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Excel Connection Manager]"
+      DTS:CreationName="EXCEL"
+      DTS:DTSID="{48B3F067-CC43-4684-9E46-ED36D046097B}"
+      DTS:ObjectName="Excel Connection Manager">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="0"
+          DTS:ConnectRetryInterval="0"
+          DTS:ConnectionString="Provider=Microsoft.ACE.OLEDB.12.0;Data Source=C:\Users\ASUS\Desktop\DWBI\assignment_1\customers.xlsx;Extended Properties=&quot;EXCEL 12.0 XML;HDR=YES&quot;;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager 2]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{9D5D2FC2-C59C-4725-AE9E-66C64CC4B4D2}"
+      DTS:ObjectName="Flat File Connection Manager 2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="C:\Users\ASUS\Desktop\DWBI\assignment_1\transactions.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="UserID"
+              DTS:DTSID="{1B140532-BE24-46C6-B414-FC081B8D7470}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ProductID"
+              DTS:DTSID="{D275F3D7-D6F6-4F1E-A851-CBE07E0745FC}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ProductName"
+              DTS:DTSID="{8E64DF89-3862-4E50-84E8-6B9FA0224125}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Category"
+              DTS:DTSID="{C83B05C2-7EA8-4AF8-80F6-55DF5192A790}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Price"
+              DTS:DTSID="{9DF98460-88A1-4345-AF20-764D563E893C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="PurchaseDate"
+              DTS:DTSID="{0991C17A-A4BF-43DB-AA77-80ECC3E95E75}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Quantity"
+              DTS:DTSID="{208CB86F-6C65-4716-9A1E-91CAEBD3D8B6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TotalAmount"
+              DTS:DTSID="{CDED6CC6-9333-4648-A9B8-2A11E24E6EC4}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="HasDiscountApplied"
+              DTS:DTSID="{99C15C3D-F8CB-4302-B475-D0007F5E3F30}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DiscountRate"
+              DTS:DTSID="{53C57665-5DCA-4A8C-B7D7-AA1BD4B1E24F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ReviewScore"
+              DTS:DTSID="{E9193778-8C65-4AAA-850F-9EADA1042116}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ReviewText"
+              DTS:DTSID="{6D938A40-0DC1-49EE-B0D3-925A4D6E87E4}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="SessionDuration"
+              DTS:DTSID="{EE830DB8-851D-4A80-A9EA-2A2E14BA5F4F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DeviceType"
+              DTS:DTSID="{65F33F86-C1C8-419E-9DF5-F994D8DA03C7}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ReferralSource"
+              DTS:DTSID="{8FC4A6DD-9F33-472F-8089-7D854D938D52}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Extract Customer Data to Staging"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{686FAB69-D63C-4A21-83C9-A91E3337CB12}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Extract Customer Data to Staging"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Extract Customer Data to Staging\Extract from Customer Excel"
+              componentClassID="Microsoft.ExcelSource"
+              contactInfo="Excel Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Excel Source"
+              name="Extract from Customer Excel"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">Sheet1$</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mapping from parameters in the SQL command to variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Excel Connection Manager]"
+                  connectionManagerRefId="Package.ConnectionManagers[Excel Connection Manager]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output]"
+                  name="Excel Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[UserID]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[UserID]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[UserID]"
+                      name="UserID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[UserName]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[UserName]"
+                      length="255"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[UserName]"
+                      name="UserName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[Age]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[Age]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[Age]"
+                      name="Age"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[Gender]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[Gender]"
+                      length="255"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[Gender]"
+                      name="Gender"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[Country]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[Country]"
+                      length="255"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[Country]"
+                      name="Country"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[SignUpDate]"
+                      dataType="date"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[SignUpDate]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[SignUpDate]"
+                      name="SignUpDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[LastLogin]"
+                      dataType="date"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[LastLogin]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[LastLogin]"
+                      name="LastLogin"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[UserID]"
+                      dataType="r8"
+                      name="UserID" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[UserName]"
+                      dataType="wstr"
+                      length="255"
+                      name="UserName" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[Age]"
+                      dataType="r8"
+                      name="Age" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[Gender]"
+                      dataType="wstr"
+                      length="255"
+                      name="Gender" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[Country]"
+                      dataType="wstr"
+                      length="255"
+                      name="Country" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[SignUpDate]"
+                      dataType="date"
+                      name="SignUpDate" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].ExternalColumns[LastLogin]"
+                      dataType="date"
+                      name="LastLogin" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output]"
+                  isErrorOut="true"
+                  name="Excel Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[UserID]"
+                      dataType="r8"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[UserID]"
+                      name="UserID" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[UserName]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[UserName]"
+                      name="UserName" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[Age]"
+                      dataType="r8"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[Age]"
+                      name="Age" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[Gender]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[Gender]"
+                      name="Gender" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[Country]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[Country]"
+                      name="Country" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[SignUpDate]"
+                      dataType="date"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[SignUpDate]"
+                      name="SignUpDate" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[LastLogin]"
+                      dataType="date"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[LastLogin]"
+                      name="LastLogin" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="Load data to Customer Staging table"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[StgCustomers]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[DESKTOP-KL64VRL\MSSQLSERVER2.Ecommerce_Staging1]"
+                  connectionManagerRefId="Package.ConnectionManagers[DESKTOP-KL64VRL\MSSQLSERVER2.Ecommerce_Staging1]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].Columns[UserID]"
+                      cachedDataType="r8"
+                      cachedName="UserID"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[UserID]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[UserID]" />
+                    <inputColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].Columns[UserName]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="UserName"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[UserName]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[UserName]" />
+                    <inputColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].Columns[Age]"
+                      cachedDataType="r8"
+                      cachedName="Age"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Age]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[Age]" />
+                    <inputColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].Columns[Gender]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Gender"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Gender]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[Gender]" />
+                    <inputColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].Columns[Country]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Country"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Country]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[Country]" />
+                    <inputColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].Columns[SignUpDate]"
+                      cachedDataType="date"
+                      cachedName="SignUpDate"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[SignUpDate]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[SignUpDate]" />
+                    <inputColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].Columns[LastLogin]"
+                      cachedDataType="date"
+                      cachedName="LastLogin"
+                      externalMetadataColumnId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[LastLogin]"
+                      lineageId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output].Columns[LastLogin]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[UserID]"
+                      dataType="r8"
+                      name="UserID" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[UserName]"
+                      dataType="wstr"
+                      length="255"
+                      name="UserName" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Age]"
+                      dataType="r8"
+                      name="Age" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Gender]"
+                      dataType="wstr"
+                      length="255"
+                      name="Gender" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Country]"
+                      dataType="wstr"
+                      length="255"
+                      name="Country" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[SignUpDate]"
+                      dataType="dbTimeStamp"
+                      name="SignUpDate" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input].ExternalColumns[LastLogin]"
+                      dataType="dbTimeStamp"
+                      name="LastLogin" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Extract Customer Data to Staging.Paths[Excel Source Output]"
+              endId="Package\Extract Customer Data to Staging\Load data to Customer Staging table.Inputs[OLE DB Destination Input]"
+              name="Excel Source Output"
+              startId="Package\Extract Customer Data to Staging\Extract from Customer Excel.Outputs[Excel Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Extract Transaction Data to Staging"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{E20D3E52-B397-42E0-9415-6FCDA94A818A}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Extract Transaction Data to Staging"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="1033"
+              name="Extract from Transactions CSV"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager 2]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager 2]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[UserID]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[UserID]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[UserID]"
+                      name="UserID"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ProductID]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[ProductID]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ProductID]"
+                      name="ProductID"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ProductName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[ProductName]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ProductName]"
+                      name="ProductName"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[Category]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[Category]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[Category]"
+                      name="Category"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[Price]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[Price]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[Price]"
+                      name="Price"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[PurchaseDate]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[PurchaseDate]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[PurchaseDate]"
+                      name="PurchaseDate"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[Quantity]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[Quantity]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[Quantity]"
+                      name="Quantity"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[TotalAmount]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[TotalAmount]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[TotalAmount]"
+                      name="TotalAmount"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[HasDiscountApplied]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[HasDiscountApplied]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[HasDiscountApplied]"
+                      name="HasDiscountApplied"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[DiscountRate]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[DiscountRate]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[DiscountRate]"
+                      name="DiscountRate"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ReviewScore]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[ReviewScore]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ReviewScore]"
+                      name="ReviewScore"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ReviewText]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[ReviewText]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ReviewText]"
+                      name="ReviewText"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[SessionDuration]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[SessionDuration]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[SessionDuration]"
+                      name="SessionDuration"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[DeviceType]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[DeviceType]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[DeviceType]"
+                      name="DeviceType"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ReferralSource]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[ReferralSource]"
+                      length="50"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ReferralSource]"
+                      name="ReferralSource"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[UserID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="UserID" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[ProductID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="ProductID" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[ProductName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="ProductName" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[Category]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Category" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[Price]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Price" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[PurchaseDate]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="PurchaseDate" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[Quantity]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Quantity" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[TotalAmount]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="TotalAmount" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[HasDiscountApplied]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="HasDiscountApplied" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[DiscountRate]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="DiscountRate" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[ReviewScore]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="ReviewScore" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[ReviewText]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="ReviewText" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[SessionDuration]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="SessionDuration" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[DeviceType]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="DeviceType" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].ExternalColumns[ReferralSource]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="ReferralSource" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="1252"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="Load data to Transaction Staging table"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[StgTransactions]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[DESKTOP-KL64VRL\MSSQLSERVER2.Ecommerce_Staging1]"
+                  connectionManagerRefId="Package.ConnectionManagers[DESKTOP-KL64VRL\MSSQLSERVER2.Ecommerce_Staging1]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[UserID]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="UserID"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[UserID]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[UserID]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[ProductID]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="ProductID"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[ProductID]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ProductID]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[ProductName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="ProductName"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[ProductName]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ProductName]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[Category]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Category"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Category]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[Category]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[Price]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Price"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Price]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[Price]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[PurchaseDate]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="PurchaseDate"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[PurchaseDate]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[PurchaseDate]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[Quantity]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Quantity"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Quantity]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[Quantity]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[TotalAmount]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TotalAmount"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[TotalAmount]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[TotalAmount]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[HasDiscountApplied]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="HasDiscountApplied"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[HasDiscountApplied]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[HasDiscountApplied]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[DiscountRate]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="DiscountRate"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[DiscountRate]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[DiscountRate]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[ReviewScore]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="ReviewScore"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[ReviewScore]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ReviewScore]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[ReviewText]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="ReviewText"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[ReviewText]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ReviewText]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[SessionDuration]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="SessionDuration"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[SessionDuration]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[SessionDuration]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[DeviceType]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="DeviceType"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[DeviceType]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[DeviceType]" />
+                    <inputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].Columns[ReferralSource]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="ReferralSource"
+                      externalMetadataColumnId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[ReferralSource]"
+                      lineageId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output].Columns[ReferralSource]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[UserID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="UserID" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[ProductID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="ProductID" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[ProductName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="ProductName" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Category]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Category" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Price]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Price" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[PurchaseDate]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="PurchaseDate" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[Quantity]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Quantity" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[TotalAmount]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="TotalAmount" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[HasDiscountApplied]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="HasDiscountApplied" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[DiscountRate]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="DiscountRate" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[ReviewScore]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="ReviewScore" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[ReviewText]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="ReviewText" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[SessionDuration]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="SessionDuration" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[DeviceType]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="DeviceType" />
+                    <externalMetadataColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input].ExternalColumns[ReferralSource]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="ReferralSource" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Extract Transaction Data to Staging.Paths[Flat File Source Output]"
+              endId="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table.Inputs[OLE DB Destination Input]"
+              name="Flat File Source Output"
+              startId="Package\Extract Transaction Data to Staging\Extract from Transactions CSV.Outputs[Flat File Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{7FBBF2EB-D16D-49A3-B97E-C27F1583F48A}"
+      DTS:From="Package\Extract Transaction Data to Staging"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\Extract Customer Data to Staging" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="232.8,41.6"
+          Id="Package\Extract Customer Data to Staging"
+          TopLeft="202.499988935888,185.466665376954" />
+        <NodeLayout
+          Size="242.4,41.6"
+          Id="Package\Extract Transaction Data to Staging"
+          TopLeft="199.16665578468,53.7333329596784" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="319.633322360284,95.3333329596784">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,90.1333324172759"
+              Start="0,0"
+              End="0,82.6333324172759">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,82.6333324172759" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Extract Customer Data to Staging">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="223.2,52.8"
+          Id="Package\Extract Customer Data to Staging\Extract from Customer Excel"
+          TopLeft="272.846149780429,130.615382669064" />
+        <NodeLayout
+          Size="280,52.8"
+          Id="Package\Extract Customer Data to Staging\Load data to Customer Staging table"
+          TopLeft="245.599996602535,244.692304046108" />
+        <EdgeLayout
+          Id="Package\Extract Customer Data to Staging.Paths[Excel Source Output]"
+          TopLeft="385.023073191482,183.415382669064">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,61.2769213770444"
+              Start="0,0"
+              End="0,53.7769213770444">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,53.7769213770444" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Extract Customer Data to Staging\Extract from Customer Excel">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Extract Customer Data to Staging\Load data to Customer Staging table">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Extract Transaction Data to Staging">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="332,47.2"
+          Id="Package\Extract Transaction Data to Staging\Extract from Transactions CSV"
+          TopLeft="233.439386628718,123.587877427785" />
+        <NodeLayout
+          Size="256.8,49.6"
+          Id="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table"
+          TopLeft="276.860598686187,251.915149850786" />
+        <EdgeLayout
+          Id="Package\Extract Transaction Data to Staging.Paths[Flat File Source Output]"
+          TopLeft="402.349992657453,170.787877427785">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,81.1272724230006"
+              Start="0,0"
+              End="0,73.6272724230006">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,73.6272724230006" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Extract Transaction Data to Staging\Load data to Transaction Staging table">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
